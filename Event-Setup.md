@@ -35,3 +35,4 @@ The secondary timer also hosts the voting system. Is it running automatically bu
 
 1. Using the URL listed on the secondary timer's screen, visit `http://IP/config`.
 1. Update the IP address on the voting slide in two places (text and qr code).
+1. Find the 3D printed mini trophies printed by https://sp4ce.berlin/model/model-bhnt.html .
