@@ -1,4 +1,8 @@
-This HOWTO explains the tasks leading up to a BHNT event. Typically they are completed one week prior to the event.
+This HOWTO explains the tasks leading up to a BHNT event. 
+
+At least one week before the event, inform the team at berlinhackandtell-orgs@googlegroups.com with the intent to host an event. Ask for volunteers to help host, and for news, and possible titles.
+
+After an event is approved, complete the following tasks. Typically they are completed one week prior to the event.
 
 ## Meetup
 
