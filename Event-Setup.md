@@ -1,5 +1,3 @@
-# Event Setup
-
 This HOWTO explains the setup process of a BHNT event at c-base.
 
 ## Microphones
