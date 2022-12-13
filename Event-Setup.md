@@ -33,6 +33,8 @@ The secondary timer was built as a backup, for portability, and as a timer that 
 
 The secondary timer also hosts the voting system. Is it running automatically but needs to be configured with names for each slot. 
 
+NB: You do not need to use the timer functionality in order to use the voting. 
+
 1. Using the URL listed on the secondary timer's screen, visit `http://IP/config`.
 1. Update the IP address on the voting slide in two places (text and qr code).
 1. Place the 3D printed mini trophies printed by https://sp4ce.berlin/model/model-bhnt.html on the podium.
