@@ -22,6 +22,8 @@ The primary timer is connected to the Matelight via the NixOS Thinkpad laptop an
 
 The secondary timer was built as a backup, for portability, and as a timer that the presenter can see on the podium. It is stored in the control room. It is controlled using a mini wireless keyboard. The keyboard can be charged using a mini-USB cable.
 
+NB: WiFi credentials are configured in `/boot/config.json` and read on boot. Any changes to `/etc/wpa_supplicant.conf` are overwritten.
+
 1. If connected, disconnect primary timer Ethernet cable. The two timers cannot run in parallel.
 1. Connect Ethernet cable to bottom patch panel port on the pillar behind the presenter.
 1. Connect power cable.
